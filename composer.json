@@ -17,8 +17,8 @@
   "minimum-stability": "stable",
   "license": "GPL-3.0+",
   "require": {
-    "php": ">=7.1",
-    "kint-php/kint": "^5"
+    "php": ">=8.0",
+    "kint-php/kint": "^6"
   },
   "config": {
     "optimize-autoloader": true

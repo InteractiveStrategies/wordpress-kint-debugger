@@ -3,11 +3,11 @@
  * Plugin Name: WordPress Kint Debugger
  * Plugin URI: https://github.com/jameelmoses/wordpress-kint-debugger
  * Description: Dump variables and traces in an organized and interactive display. Works with Debug Bar.
- * Version: 2.0.0
+ * Version: 3.0.0
  * Author: Jameel Moses
  * Author URI: https://github.com/jameelmoses
  * Requires: 2.5 or higher
- * Requires PHP: 7.1
+ * Requires PHP: 8.0
  * License: Dual license GPL-3.0 & MIT (Kint is licensed MIT)
  *
  * This program is free software; you can redistribute it and/or modify
